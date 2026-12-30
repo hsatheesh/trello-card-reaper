@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="https://p.trellocdn.com/power-up.min.css" />
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        padding: 12px;
+        font-size: 14px;
+      }
+      .warning {
+        color: #b04632;
+        font-weight: 600;
+      }
+      .card-name {
+        margin: 10px 0 16px;
+        word-break: break-word;
+      }
+      .buttons {
+        display: flex;
+        gap: 8px;
+      }
+      #error {
+        color: #b04632;
+        margin-top: 10px;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="warning">This permanently deletes the card. It will NOT go to the Archive and cannot be recovered from Trello.</p>
+    <p>Card: <span class="card-name" id="card-name"></span></p>
+    <div class="buttons">
+      <button class="basic" id="cancel">Cancel</button>
+      <button class="mod-primary" id="confirm">Yes, delete it</button>
+    </div>
+    <p id="error"></p>
+
+    <script src="https://p.trellocdn.com/power-up.min.js"></script>
+    <script src="config.js"></script>
+    <script src="delete.js"></script>
+  </body>
+</html>
